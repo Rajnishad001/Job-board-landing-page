@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find your dream job</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">Q</span> Board
+        </div>
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Browse Job</a>
+            <div class="dropdown">
+                <a href="#">Pages ▼</a>
+                </div>
+            <a href="#">Blog ▼</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="auth-buttons">
+            <button class="btn-login" onclick="handleLogin()">Log In</button>
+            <button class="btn-post-job" onclick="handlePostJob()">Post A Job</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="job-count">4536+ Jobs listed</p>
+                    <h1>Find your Dream Job</h1>
+                    <p class="hero-subtitle">We provide online instant cash loans with quick approval that suit your term length</p>
+                    <button class="btn-upload" onclick="handleUploadResume()">Upload Your Resume</button>
+                </div>
+                <div class="hero-illustration">
+                    <div class="illustration-box">
+                        </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="search-bar">
+                <form id="job-search-form">
+                    <input type="text" placeholder="Search keyword" class="search-input">
+                    <select class="search-input">
+                        <option value="">Location</option>
+                    </select>
+                    <select class="search-input">
+                        <option value="">Category</option>
+                    </select>
+                    <button type="submit" class="btn-find-job">Find Job</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+/* style.css */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --primary-blue: #007bff; /* Main button color */
+    --hero-blue: #0056e8;    /* Darker blue for background */
+    --light-green: #38c172;  /* Green upload button/Find Job button */
+    --text-dark: #333;
+    --text-light: #fff;
+}
+
+body {
+    background-color: #f4f7f6;
+}
+
+/* --- Header & Navigation --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background-color: var(--text-light);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+}
+
+.logo-icon {
+    background-color: var(--light-green);
+    color: var(--text-light);
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 5px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.nav-links a, .nav-links .dropdown a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.auth-buttons button {
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+.btn-login {
+    background: none;
+    color: var(--text-dark);
+}
+
+.btn-post-job {
+    background-color: var(--primary-blue);
+    color: var(--text-light);
+}
+
+/* --- Hero Section (The Big Blue Area) --- */
+.hero-section {
+    background-color: var(--hero-blue);
+    background-image: linear-gradient(135deg, #0056e8, #0093ff); /* Gradient effect */
+    color: var(--text-light);
+    padding: 80px 10%;
+    position: relative;
+    /* This clip-path attempts to mimic the curved bottom edge */
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%); 
+    background-color: var(--hero-blue);
+    background-image: linear-gradient(135deg, #0056e8, #0093ff);
+    color: var(--text-light);
+}
+
+.hero-section .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.job-count {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+.hero-content h1 {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 80%;
+}
+
+.btn-upload {
+    background-color: var(--light-green);
+    color: var(--text-light);
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-upload:hover {
+    background-color: #2b9e59;
+}
+
+/* Illustration Placeholder */
+.hero-illustration {
+    position: relative;
+    width: 45%;
+    height: 350px;
+    /* In a real project, the image/SVG would be placed here. */
+}
+
+/* --- Job Search Section --- */
+.search-section {
+    /* Pull the search bar up over the curved edge of the hero section */
+    margin-top: -60px; 
+    padding: 0 10%;
+}
+
+.search-bar {
+    background-color: var(--text-light);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#job-search-form {
+    display: flex;
+    gap: 15px;
+}
+
+.search-input, #job-search-form select {
+    flex-grow: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #666;
+}
+
+.btn-find-job {
+    background-color: var(--light-green);
+    color: var(--text-light);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.btn-find-job:hover {
+    background-color: #2b9e59;
+}
